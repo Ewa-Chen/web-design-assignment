@@ -1,0 +1,42 @@
+h1{
+    color:tomato;
+    background-color: aquamarine;
+}
+body{
+    background-color: blanchedalmond;
+}
+.author{
+    font-size: 0.8em;
+    color: rgb(83, 83, 83);
+}
+p{
+    font-size: 1.3em;
+    line-height: 2;
+}
+.tag{
+    border: 1px solid rgb(83, 131, 177);
+    padding: 10px;
+    width: 110px;
+    text-align: center;
+    line-height: 1;
+    float: left;
+    margin-right: 20px;
+    color: rgb(83, 131, 177);
+}
+.right{
+    float: right;
+}
+.clear{
+    clear:both;
+}
+.main-picture{
+     width: 800px;
+     height: 450px;
+}
+.ai{
+    width: 600px;
+    padding: 20px;
+    border-radius: 20px;
+    margin-bottom: -10px;
+    clear: both;
+}
