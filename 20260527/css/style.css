@@ -1,0 +1,19 @@
+.hr{
+    box-shadow: 1px 1px 1px 1px gray;
+}
+.carousel-item img{
+    border-radius: 20px;
+    margin-top: 100px;
+}
+#products{
+    margin-top: 100px;
+}
+.card, .card img{
+    border-radius: 10px 10px 0px 0px;
+}
+.btn{
+    border: 1px solid black;
+    border-radius: 25px;
+    padding: 10px,20px;
+    margin-top: 10px;
+}
