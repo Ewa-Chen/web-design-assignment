@@ -1,0 +1,227 @@
+nav li {
+    list-style: none;
+    display: inline-block;
+    text-align: center;
+    border-radius: 20px;
+    font-size: 1.2em;
+}
+
+nav li a {
+    text-decoration: none;
+    padding: 10px 20px;
+    color: black;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    width: 700px;
+    margin: auto;
+    background-color: #d6f0f7;
+    border-radius: 50px;
+    color: #1e293b;
+}
+
+nav ul {
+    padding: 0px;
+}
+
+.active {
+    background-color: #60a5fa;
+    color: #ffffff;
+}
+
+.circle {
+    width: 400px;
+    height: 400px;
+    border-radius: 50%;
+}
+
+#Home {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+    margin-top: 150px;
+}
+
+#Home .btn a {
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 50px;
+    font-size: 1.2em;
+    background-color: #60a5fa;
+    color: #ffffff;
+    margin-right: 20px;
+}
+
+#Home .btn {
+    margin-top: 50px;
+}
+
+#Home h1 {
+    font-size: 4.5em;
+}
+
+#Home h2 {
+    font-size: 2em;
+}
+
+#AboutMe {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+    margin-top: 150px;
+}
+
+#AboutMe li {
+    list-style: none;
+}
+
+#Portfolio {
+    width: 70%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    margin: 0px auto;
+    margin-top: 100px;
+}
+
+#Portfolio .item {
+    width: 350px;
+    border: 1px solid gray;
+    border-radius: 15px;
+}
+
+#Portfolio .item img {
+    width: 100%;
+    border-radius: 10px 10px 0px 0px;
+}
+
+#Portfolio .item h2 {
+    display: flex;
+    justify-content: center;
+    align-content: flex-end;
+}
+
+#Skills {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 100px;
+    gap: 50px;
+}
+
+#Skills .card {
+    padding: 10px 20px;
+    border: 1px solid gray;
+}
+
+#Skills .bar {
+    width: 400px;
+    height: 15px;
+    background: #E2E8F0;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#Skills .c {
+    width: 90%;
+    height: 100%;
+    background: #60A5FA;
+}
+
+#Skills .html {
+    width: 75%;
+    height: 100%;
+    background: #60A5FA;
+}
+
+#Skills .python {
+    width: 60%;
+    height: 100%;
+    background: #60A5FA;
+}
+
+#Contact {
+    width: 798px;
+    margin: 40px auto;
+    padding: 40px 80px;
+    border: 1px solid #f6bb9a;
+    background-color: #fff;
+}
+
+#Contact .entryTable {
+    width: 100%;
+    margin-bottom: 30px;
+    border: 2px solid #f6bb9e;
+    border-collapse: collapse;
+}
+
+#Contact .entryTable th,
+#Contact .entryTable td {
+    padding: 10px 20px;
+    border: 1px solid #f6bb9e;
+}
+
+#Contact .entryTable th {
+    width: 10em;
+    background-color: #ffeeee;
+    text-align: left;
+}
+
+#Contact .entryTable caption {
+    margin-bottom: 10px;
+}
+
+#Contact .entryTable input[type="text"],
+#Contact .entryTable input[type="email"],
+#Contact .entryTable input[type="tel"],
+#Contact .entryTable textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+    font-size: 1em;
+}
+
+#Contact .entryTable input[type="text"]:focus,
+#Contact .entryTable input[type="email"]:focus,
+#Contact .entryTable input[type="tel"]:focus,
+#Contact .entryTable textarea:focus {
+    background-color: #ffffee;
+    outline: none;
+    border-left: 5px solid #ffa700;
+}
+
+#Contact label,
+#Contact input,
+#Contact textarea,
+#Contact select {
+    cursor: pointer;
+}
+
+#Contact .entryBtns {
+    text-align: center;
+}
+
+#Contact .entryBtns input {
+    width: 200px;
+    margin: 0 10px;
+    padding: 10px;
+    background: #fff;
+    border: 2px solid #f6bb9e;
+    border-radius: 30px;
+    font-size: 1em;
+}
+
+#Contact .entryBtns input[type="submit"] {
+    background-color: #fadccc;
+}
+
+#Contact .entryBtns input:hover {
+    opacity: 0.7;
+}
